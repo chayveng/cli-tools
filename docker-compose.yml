@@ -1,0 +1,10 @@
+services:
+  cli:
+    image: python:3.12-slim
+    container_name: ssl-vpn-cli
+    tty: true
+    stdin_open: true
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: python script.py
